@@ -5,6 +5,11 @@
     "data": "atual"
   },
   {
+    "label": "12/12/2026",
+    "file": "saida/sipii_caixa_20261212.csv",
+    "data": "20261212"
+  },
+  {
     "label": "11/12/2026",
     "file": "saida/sipii_caixa_20261211.csv",
     "data": "20261211"
